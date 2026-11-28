@@ -312,7 +312,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-11-23T09:26:21Z",
+   "newest": "2026-11-28T20:46:22Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -334,7 +334,9 @@
     "a3069683d6a9",
     "2dd7d09caeed",
     "2d291db7507d",
-    "bdeab2f4190a"
+    "bdeab2f4190a",
+    "f95a468fc168",
+    "645dc1d3e930"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -877,7 +879,8 @@
     "d8791b810706",
     "7aaf7f8edbbd",
     "7543c4d3615e",
-    "73bd586e68a2"
+    "73bd586e68a2",
+    "6d1739f84d2d"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -956,14 +959,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-11-28T03:19:20Z",
+   "newest": "2026-11-28T17:53:02Z",
    "seen": [
-    "1ab0e2333ee6",
-    "e0d2154f5b77",
-    "48b46abf2f4b",
-    "835634d7fc9f",
-    "a46e3559f366",
-    "e8c8607079b7",
     "377cbb05db43",
     "0ae7a146eb9e",
     "b904ad4f2551",
@@ -1157,7 +1154,13 @@
     "4c9b743c4e0b",
     "f3e8e27f0a32",
     "5769d3ad7fbd",
-    "e779a0f62e01"
+    "e779a0f62e01",
+    "2d39559f7a0a",
+    "6652f09148e5",
+    "44bbc760a530",
+    "4b776a977750",
+    "3fc1002865a7",
+    "1c6bacdd7694"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2106,10 +2109,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-11-27T19:26:04Z",
+   "newest": "2026-11-28T17:45:59Z",
    "seen": [
-    "1aedc3ffafe5",
-    "63cdf286f06a",
     "d6dd46466a93",
     "4ba7cadb265a",
     "9c8bdd95a7d5",
@@ -2307,7 +2308,9 @@
     "2778b393e634",
     "8b62149719af",
     "72cf1a5347d2",
-    "c33ac200edb1"
+    "c33ac200edb1",
+    "2607e0272e79",
+    "259243c742ec"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2343,9 +2346,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-11-27T14:00:00Z",
+   "newest": "2026-11-28T18:54:58Z",
    "seen": [
-    "6b9e3ee1668a",
     "e6322b04dc37",
     "fb0bdb4fc38c",
     "e7e812bf5a39",
@@ -2544,7 +2546,8 @@
     "18183c9633d3",
     "93c690782c8e",
     "5201e32eaba2",
-    "e3cacbfd3b06"
+    "e3cacbfd3b06",
+    "0feb7150aae2"
    ]
   }
  }
