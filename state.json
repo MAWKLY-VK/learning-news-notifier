@@ -606,7 +606,7 @@
    ]
   },
   "https://github.com/ollama/ollama/releases.atom": {
-   "newest": "2026-11-27T21:47:32Z",
+   "newest": "2026-11-28T23:06:39Z",
    "seen": [
     "8cb56d93255a",
     "ea4ec1f2b6c3",
@@ -640,7 +640,8 @@
     "720d012dfb75",
     "6f09ebd7614e",
     "c60f85fb6cf6",
-    "9aae4d8dcd07"
+    "9aae4d8dcd07",
+    "653e1f9c7247"
    ]
   },
   "https://github.com/open-webui/open-webui/releases.atom": {
@@ -880,7 +881,13 @@
     "7aaf7f8edbbd",
     "7543c4d3615e",
     "73bd586e68a2",
-    "6d1739f84d2d"
+    "6d1739f84d2d",
+    "144f0e258ce8",
+    "5ef1eca957c5",
+    "4ac17be1ca7f",
+    "f7a962480332",
+    "152190f812ed",
+    "bc3f80d317a9"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -959,13 +966,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-11-28T17:53:02Z",
+   "newest": "2026-11-29T02:24:23Z",
    "seen": [
-    "377cbb05db43",
-    "0ae7a146eb9e",
-    "b904ad4f2551",
-    "e2297282266b",
-    "d215e4f70b52",
     "699eda66f410",
     "8b5e09b57bb2",
     "0326fede8fee",
@@ -1160,7 +1162,12 @@
     "44bbc760a530",
     "4b776a977750",
     "3fc1002865a7",
-    "1c6bacdd7694"
+    "1c6bacdd7694",
+    "5ec3d9f46398",
+    "ddd811c71ac1",
+    "f811dfc83c27",
+    "b3a19616e8cb",
+    "bf051ea29e19"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
