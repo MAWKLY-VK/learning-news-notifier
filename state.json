@@ -74,13 +74,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-04T07:26:58Z",
+   "newest": "2026-12-04T16:16:11Z",
    "seen": [
-    "c5154d08fadf",
-    "2c42fb617031",
-    "7bdf0c6dc5dc",
-    "7cd796fba406",
-    "bd73ebc7b854",
     "b579a343e6b6",
     "329980cc6fad",
     "9844bc61915e",
@@ -275,7 +270,12 @@
     "bfc8b50758ad",
     "00eb51171ea8",
     "f826bc33c8c8",
-    "d90d73473f8a"
+    "d90d73473f8a",
+    "2ce1bfce29ed",
+    "2bfe74fb19d5",
+    "6b07480ef2f1",
+    "ee7a72690946",
+    "7609e1ac9654"
    ]
   },
   "https://github.blog/feed/": {
@@ -418,7 +418,7 @@
    ]
   },
   "https://github.com/anthropics/skills/commits/main.atom": {
-   "newest": "2026-12-01T23:11:23Z",
+   "newest": "2026-12-04T17:28:56Z",
    "seen": [
     "f82caf9045bf",
     "d04dd6283a45",
@@ -444,7 +444,8 @@
     "6a31fbc32ac4",
     "8d2e9a23e4d1",
     "594c55abdb56",
-    "606d0aeba8f8"
+    "606d0aeba8f8",
+    "5e448ac64612"
    ]
   },
   "https://github.com/coreyhaines31/marketingskills/releases.atom": {
@@ -526,7 +527,7 @@
    ]
   },
   "https://github.com/huggingface/transformers/releases.atom": {
-   "newest": "2026-12-04T02:09:29Z",
+   "newest": "2026-12-04T12:19:57Z",
    "seen": [
     "d0451f3c6201",
     "777fa8f3c012",
@@ -923,7 +924,7 @@
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-04T02:30:24Z",
+   "newest": "2026-12-04T17:51:30Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1001,18 +1002,13 @@
     "37f04a20befa",
     "d430d4e20cde",
     "697ff484f147",
-    "b668854595e4"
+    "b668854595e4",
+    "ead8d2c55980"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-04T02:12:12Z",
+   "newest": "2026-12-04T14:37:23Z",
    "seen": [
-    "5388f4beff74",
-    "9db27ee9714d",
-    "5238c1d28e7e",
-    "959a00564dab",
-    "fe58eb373a01",
-    "6b9ea8c1b1b1",
     "0dc5cf8a16dd",
     "f9076477237d",
     "1d00426cf0a4",
@@ -1206,11 +1202,17 @@
     "38ab4557bb30",
     "dd86a6a5b898",
     "b96e422a3085",
-    "34aa96394256"
+    "34aa96394256",
+    "5b81b8886a9a",
+    "d9c8d41f598e",
+    "6517741cb889",
+    "0e5f1aa4daa7",
+    "2807e9f738d6",
+    "0a9970301916"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
-   "newest": "2026-12-04T00:00:00Z",
+   "newest": "2026-12-04T15:30:06Z",
    "seen": [
     "8ff67d77127c",
     "9101339b1ac2",
@@ -1341,7 +1343,8 @@
     "89c5d2b005a4",
     "8e49ed977203",
     "c794660dc50f",
-    "dbb2285f26a4"
+    "dbb2285f26a4",
+    "294380d1fa5d"
    ]
   },
   "https://krebsonsecurity.com/feed/": {
@@ -1369,7 +1372,7 @@
    ]
   },
   "https://openai.com/news/rss.xml": {
-   "newest": "2026-12-03T14:00:00Z",
+   "newest": "2026-12-04T16:00:00Z",
    "seen": [
     "1dd9ce125c6e",
     "1d5a9cc2d950",
@@ -1565,7 +1568,8 @@
     "f2921a416040",
     "66a22631f353",
     "ec02305e0a9f",
-    "cf4c73d79350"
+    "cf4c73d79350",
+    "9d2088865661"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
@@ -2184,13 +2188,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-04T08:38:40Z",
+   "newest": "2026-12-04T15:00:10Z",
    "seen": [
-    "33bc3cf0f92e",
-    "50eb1dccf495",
-    "09de80ae0aa4",
-    "9814f0299437",
-    "230bcad0faf3",
     "16367edd00b6",
     "6cc651115394",
     "474586429e7c",
@@ -2385,11 +2384,16 @@
     "8d874a183ff4",
     "c7c62d4ce62d",
     "924e41f241bd",
-    "e4c28b463b9e"
+    "e4c28b463b9e",
+    "f1026d54089f",
+    "05b2285dfdce",
+    "a2bf04cb1348",
+    "1d8e19e4666e",
+    "23bfdd1f01f9"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
-   "newest": "2026-12-02T14:55:39Z",
+   "newest": "2026-12-04T15:16:26Z",
    "seen": [
     "21028eea3cf4",
     "47af22fffb9c",
@@ -2419,14 +2423,13 @@
     "44a3bfb19311",
     "b21d3ad94d32",
     "177841c53f7e",
-    "a7b4258e31a5"
+    "a7b4258e31a5",
+    "8aa8c19cdfab"
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-03T23:15:00Z",
+   "newest": "2026-12-04T13:57:34Z",
    "seen": [
-    "32355f30e2bb",
-    "995dfc6af7b2",
     "ef0271738d48",
     "e5294349415e",
     "cea09cba3ca0",
@@ -2624,7 +2627,9 @@
     "226b0b65068c",
     "91de9f713157",
     "2dcdf8b57c36",
-    "b5e5136e384b"
+    "b5e5136e384b",
+    "7cf6701b5e39",
+    "a55ed2529d5e"
    ]
   }
  }
