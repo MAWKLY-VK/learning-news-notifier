@@ -372,7 +372,7 @@
    ]
   },
   "https://github.com/anthropics/claude-code/releases.atom": {
-   "newest": "2026-12-03T20:16:11Z",
+   "newest": "2026-12-04T19:25:32Z",
    "seen": [
     "e630e4025c88",
     "b0ee8db96d1f",
@@ -414,7 +414,8 @@
     "2fb179cdfeee",
     "54ad5fffac41",
     "cbe1b6cc130f",
-    "954e0d681ddd"
+    "954e0d681ddd",
+    "5652edbc90c4"
    ]
   },
   "https://github.com/anthropics/skills/commits/main.atom": {
@@ -449,7 +450,7 @@
    ]
   },
   "https://github.com/coreyhaines31/marketingskills/releases.atom": {
-   "newest": "2026-12-01T17:57:26Z",
+   "newest": "2026-12-05T00:35:24Z",
    "seen": [
     "0fdf745467ff",
     "d7ba0ac90f78",
@@ -508,7 +509,8 @@
     "0295c99249c9",
     "244150104db5",
     "716b4350a331",
-    "43cdf1f1e66d"
+    "43cdf1f1e66d",
+    "9dec422d8cbb"
    ]
   },
   "https://github.com/google-gemini/gemini-cli/releases.atom": {
@@ -721,7 +723,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "b9d5d49ff62d",
     "658a853f2930",
     "c0aa06e36ac6",
     "0a5981180547",
@@ -920,11 +921,12 @@
     "98345e3777a2",
     "d53868873bf1",
     "c4de830d03d7",
-    "9df73b3b9f97"
+    "9df73b3b9f97",
+    "2b1ecbec7ce9"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-04T17:51:30Z",
+   "newest": "2026-12-04T19:40:39Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1003,19 +1005,13 @@
     "d430d4e20cde",
     "697ff484f147",
     "b668854595e4",
-    "ead8d2c55980"
+    "ead8d2c55980",
+    "23adcc0c1268"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-04T14:37:23Z",
+   "newest": "2026-12-04T18:03:19Z",
    "seen": [
-    "0dc5cf8a16dd",
-    "f9076477237d",
-    "1d00426cf0a4",
-    "f3a4b3cb12d9",
-    "59de66221897",
-    "a42170d891b6",
-    "de92e267217a",
     "2d20317db60d",
     "2513963c59b1",
     "f1812084c07a",
@@ -1208,7 +1204,14 @@
     "6517741cb889",
     "0e5f1aa4daa7",
     "2807e9f738d6",
-    "0a9970301916"
+    "0a9970301916",
+    "f627502fa13f",
+    "2782d6070aa7",
+    "65a482b3f83f",
+    "37fe6ee3c16f",
+    "84e8112f78d7",
+    "89b6a63e2a0a",
+    "6d5d8f5e7aee"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -1569,7 +1572,8 @@
     "66a22631f353",
     "ec02305e0a9f",
     "cf4c73d79350",
-    "9d2088865661"
+    "9d2088865661",
+    "6c7d117aaa8b"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
@@ -2188,11 +2192,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-04T15:00:10Z",
+   "newest": "2026-12-04T21:56:42Z",
    "seen": [
-    "16367edd00b6",
-    "6cc651115394",
-    "474586429e7c",
     "15c0b59087ed",
     "693679885746",
     "a9021fd43362",
@@ -2389,7 +2390,10 @@
     "05b2285dfdce",
     "a2bf04cb1348",
     "1d8e19e4666e",
-    "23bfdd1f01f9"
+    "23bfdd1f01f9",
+    "7697a23da5fa",
+    "53cd409a3d55",
+    "524e2ebfc037"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2428,9 +2432,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-04T13:57:34Z",
+   "newest": "2026-12-04T18:45:03Z",
    "seen": [
-    "ef0271738d48",
     "e5294349415e",
     "cea09cba3ca0",
     "15e77cdbe4b1",
@@ -2629,7 +2632,8 @@
     "2dcdf8b57c36",
     "b5e5136e384b",
     "7cf6701b5e39",
-    "a55ed2529d5e"
+    "a55ed2529d5e",
+    "4cb1e6d586b6"
    ]
   }
  }
