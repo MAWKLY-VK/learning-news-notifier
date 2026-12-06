@@ -725,8 +725,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "658a853f2930",
-    "c0aa06e36ac6",
     "0a5981180547",
     "670d5bb07cd3",
     "d5b32e54a193",
@@ -924,7 +922,9 @@
     "d53868873bf1",
     "c4de830d03d7",
     "9df73b3b9f97",
-    "2b1ecbec7ce9"
+    "2b1ecbec7ce9",
+    "a4d7d5e12dcd",
+    "4ecc2d0ee83c"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -1012,15 +1012,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-05T17:22:31Z",
+   "newest": "2026-12-06T00:06:28Z",
    "seen": [
-    "19066dcb6c65",
-    "91b496685494",
-    "61b9bf04acb4",
-    "d10aa6039c50",
-    "169a0d31a13c",
-    "f9e01e510cc3",
-    "9087b1c4aeb8",
     "7e15fdf2a936",
     "7f1819ef7781",
     "7d53544f652c",
@@ -1213,7 +1206,14 @@
     "d876747c0ea5",
     "32ab35b00b9b",
     "7202763f5cca",
-    "835410d1c4c3"
+    "835410d1c4c3",
+    "5fbeee0448f9",
+    "cf92e5c16650",
+    "d388184bac97",
+    "a4e5634f58e3",
+    "54b562e77876",
+    "2ccdce4461c4",
+    "45f7987549ee"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2435,9 +2435,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-05T19:49:32Z",
+   "newest": "2026-12-05T22:46:47Z",
    "seen": [
-    "15e77cdbe4b1",
     "fe7f7bf132f0",
     "bd4b64b23441",
     "1cf30bc9f44c",
@@ -2636,7 +2635,8 @@
     "a55ed2529d5e",
     "4cb1e6d586b6",
     "1810a4a1212c",
-    "9e0cf48166f0"
+    "9e0cf48166f0",
+    "97d8b57ecce3"
    ]
   }
  }
