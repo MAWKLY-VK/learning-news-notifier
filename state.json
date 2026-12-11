@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://deepmind.google/blog/rss.xml": {
-   "newest": "2026-12-08T14:20:38Z",
+   "newest": "2026-12-10T17:06:40Z",
    "seen": [
     "ce11f0ad142d",
     "548bdf100a67",
@@ -71,21 +71,14 @@
     "dd94f7af62fb",
     "64c64f6e043c",
     "5568840391b0",
-    "00e8920eed20"
+    "00e8920eed20",
+    "59e896b56ef6",
+    "1bfd07aab824"
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-10T07:27:01Z",
+   "newest": "2026-12-11T05:03:54Z",
    "seen": [
-    "093b008afb96",
-    "1acaa8e77a2e",
-    "0215fb6873ae",
-    "950205e16691",
-    "9e0cc84d062d",
-    "c0eea237828e",
-    "5df4bf07aed5",
-    "d030547d1ad3",
-    "fe3ab0485c82",
     "79815295aaa3",
     "c6e1d6a77271",
     "fb5ac890be2a",
@@ -276,11 +269,20 @@
     "226662514f44",
     "d9556e38583a",
     "5023c3acf983",
-    "921bc8301b09"
+    "921bc8301b09",
+    "9c30a7e47502",
+    "11f6e9ca51d7",
+    "1cd8bdcd9266",
+    "7e2d51d3e332",
+    "5788999d8be2",
+    "2871dee3b193",
+    "781c85401a2d",
+    "e05dc292a20c",
+    "9675ffafb6da"
    ]
   },
   "https://github.blog/feed/": {
-   "newest": "2026-12-10T01:36:41Z",
+   "newest": "2026-12-10T22:01:44Z",
    "seen": [
     "1515a8a30657",
     "3902c431970b",
@@ -324,7 +326,8 @@
     "17310eeb8209",
     "6a09c118139a",
     "87511388ce71",
-    "a5dafa940ea8"
+    "a5dafa940ea8",
+    "59fc5bbf3609"
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
@@ -381,7 +384,7 @@
    ]
   },
   "https://github.com/anthropics/claude-code/releases.atom": {
-   "newest": "2026-12-09T20:25:55Z",
+   "newest": "2026-12-10T22:04:55Z",
    "seen": [
     "e630e4025c88",
     "b0ee8db96d1f",
@@ -427,7 +430,8 @@
     "5652edbc90c4",
     "c03d8e4c50c0",
     "4407951cf227",
-    "7ae425445a98"
+    "7ae425445a98",
+    "e66b1a06064a"
    ]
   },
   "https://github.com/anthropics/skills/commits/main.atom": {
@@ -462,7 +466,7 @@
    ]
   },
   "https://github.com/coreyhaines31/marketingskills/releases.atom": {
-   "newest": "2026-12-09T22:15:19Z",
+   "newest": "2026-12-11T04:10:28Z",
    "seen": [
     "0fdf745467ff",
     "d7ba0ac90f78",
@@ -529,7 +533,13 @@
     "5639cb925bee",
     "e62279eb8e4a",
     "8184bba29fc5",
-    "3ffa002b4e15"
+    "3ffa002b4e15",
+    "2589266cdc5f",
+    "9d02195e94f4",
+    "9d18175991e3",
+    "e96cc453cde8",
+    "f6942fa341ec",
+    "9e822434911b"
    ]
   },
   "https://github.com/google-gemini/gemini-cli/releases.atom": {
@@ -579,7 +589,7 @@
    ]
   },
   "https://github.com/mksglu/context-mode/releases.atom": {
-   "newest": "2026-12-08T15:40:51Z",
+   "newest": "2026-12-10T11:28:12Z",
    "seen": [
     "483f70c33d9f",
     "e4d393f360f4",
@@ -656,11 +666,12 @@
     "ced113ff4d52",
     "ae7436f4f9ed",
     "9cb54cae4538",
-    "041e36c3f34d"
+    "041e36c3f34d",
+    "e5927e166895"
    ]
   },
   "https://github.com/ollama/ollama/releases.atom": {
-   "newest": "2026-12-08T18:24:16Z",
+   "newest": "2026-12-11T05:31:13Z",
    "seen": [
     "8cb56d93255a",
     "ea4ec1f2b6c3",
@@ -700,7 +711,8 @@
     "1c5061677b7a",
     "dfc548fa6eae",
     "0d4e5ac18508",
-    "b7baddc27596"
+    "b7baddc27596",
+    "7f277377432e"
    ]
   },
   "https://github.com/open-webui/open-webui/releases.atom": {
@@ -729,7 +741,7 @@
    ]
   },
   "https://github.com/openai/codex/releases.atom": {
-   "newest": "2026-12-09T01:56:07Z",
+   "newest": "2026-12-11T05:55:21Z",
    "seen": [
     "4a2f620f713a",
     "78223fbdd62d",
@@ -747,19 +759,15 @@
     "c0f84bf74fb6",
     "f2d537f583cf",
     "f270df950bac",
-    "d2644e07beab"
+    "d2644e07beab",
+    "988d4cb4839e",
+    "fff1097b335a",
+    "825555af80df"
    ]
   },
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "4272fe4ec844",
-    "d943f25b1127",
-    "7ef4add10e64",
-    "96c77360652b",
-    "fa6324f2e756",
-    "66fbe81d8a1c",
-    "fe5c002f4434",
     "50f28f7c1130",
     "f6da0d0af662",
     "2e328cd51ca7",
@@ -952,11 +960,18 @@
     "8584aef728e8",
     "90fa555efa36",
     "67f53ac776cc",
-    "2235ee77805e"
+    "2235ee77805e",
+    "e53f03a351a0",
+    "d5776d233de4",
+    "60f6bf502cd9",
+    "6e3f7abcdb92",
+    "b37e065ee276",
+    "05ba3f01a666",
+    "3866d49effdd"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-09T19:35:57Z",
+   "newest": "2026-12-11T00:47:39Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1041,21 +1056,15 @@
     "352f2e991b8f",
     "e3ebbe43c27a",
     "9f963891c395",
-    "1334dfe4912c"
+    "1334dfe4912c",
+    "0e6d92f92e4e",
+    "88421c776cfa",
+    "36fb7cde5555"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-10T04:24:35Z",
+   "newest": "2026-12-11T02:39:54Z",
    "seen": [
-    "df37fc90a546",
-    "95e165994892",
-    "3b4c35516ecf",
-    "8b66d0ed348f",
-    "35f854dd7615",
-    "1d885c0311c6",
-    "9d75587bb3a8",
-    "61e15db8fd33",
-    "c55d66d34a35",
     "f53ebad7a9df",
     "c4d876391e93",
     "fd2d852f88b6",
@@ -1246,11 +1255,20 @@
     "90f7a046fdbd",
     "c512eaf1776a",
     "ad455f67616d",
-    "ed3614c552ea"
+    "ed3614c552ea",
+    "ead94d877a06",
+    "f95550a8814a",
+    "f9dfe8b5d0d9",
+    "c92335f1da01",
+    "d1ace7e29ceb",
+    "456d7889fae5",
+    "d60e65dc9f32",
+    "943ae3b21ef4",
+    "7b6e09c70ecb"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
-   "newest": "2026-12-10T09:18:08Z",
+   "newest": "2026-12-10T19:15:09Z",
    "seen": [
     "8ff67d77127c",
     "9101339b1ac2",
@@ -1389,7 +1407,12 @@
     "26005cd2c688",
     "ea9365aaf40a",
     "4fd2cc89ad01",
-    "2a964702e794"
+    "2a964702e794",
+    "3b535143f8aa",
+    "f213d469e569",
+    "349bca1a08cc",
+    "cf110853a2fa",
+    "d144f5d457de"
    ]
   },
   "https://krebsonsecurity.com/feed/": {
@@ -1418,12 +1441,8 @@
    ]
   },
   "https://openai.com/news/rss.xml": {
-   "newest": "2026-12-09T18:00:00Z",
+   "newest": "2026-12-10T15:00:00Z",
    "seen": [
-    "7357353a1f1d",
-    "01d4e543c941",
-    "1d77064cbebb",
-    "9d02eeb8cef1",
     "69f2b5ec7d18",
     "e34096097658",
     "d2d497e5eee4",
@@ -1619,62 +1638,16 @@
     "32a73805d662",
     "cb517d005a38",
     "e76431827bf2",
-    "550e879ddd76"
+    "550e879ddd76",
+    "f21ee4ef23ad",
+    "869e6acd58c4",
+    "26704865ba4f",
+    "6038bf24f14a"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
-   "newest": "2026-12-10T05:00:00Z",
+   "newest": "2026-12-11T05:00:00Z",
    "seen": [
-    "47d49e47c204",
-    "7129be038e29",
-    "faf89885ffd8",
-    "d7d98a6161a5",
-    "03a1d0e66cb1",
-    "f035870c0a23",
-    "09cf3f6062d7",
-    "97b019b0faf9",
-    "761b3f595741",
-    "fbb331bcab9d",
-    "99190b6dfd72",
-    "c2b45be0d880",
-    "8d01569c3be5",
-    "ea399045a96e",
-    "6a15c8618f88",
-    "6cd79fb99d3a",
-    "2ee534acfd0d",
-    "9f2751c448d8",
-    "004d55dd1691",
-    "850d07b10572",
-    "5b934e8b9967",
-    "a9c113e5db82",
-    "6f9786a813bf",
-    "54cf891eb73d",
-    "aa8ff74f138e",
-    "6e6faefd535e",
-    "4b72f3278346",
-    "195b81c16ca4",
-    "4598c27c3346",
-    "c247dede2962",
-    "b824bdb7c9a6",
-    "e85784203065",
-    "1427fca049d9",
-    "2d378b764bb0",
-    "ea0d8ea7680a",
-    "a3566d65dd5a",
-    "035fea4de4ac",
-    "cee0e7106f6f",
-    "6fbb778ed659",
-    "2ff56d56dd94",
-    "77d03e73f61d",
-    "7c2c98eedf85",
-    "fbbe3b5c03be",
-    "80b540500628",
-    "d35954345276",
-    "8989584ce26b",
-    "44fbd867b00a",
-    "6ce6db1627c2",
-    "ce9dd9c70afb",
-    "82ee220d7fc6",
     "3b6eb8d373ba",
     "ffa7ffe831d2",
     "d4409bc1de87",
@@ -1824,52 +1797,62 @@
     "69f40c14c1e7",
     "ee5b66dca08a",
     "7a8a5db57686",
-    "0c396ae48f28"
+    "0c396ae48f28",
+    "857dcbd72890",
+    "46941565c79d",
+    "1c8ac1e117e6",
+    "0b468612b0c9",
+    "e2fad3aaecf2",
+    "2f70d25cc58b",
+    "5d8e1084d2cd",
+    "0db2069ea35a",
+    "e3292fef4897",
+    "f3841da3ff71",
+    "0b842b137cba",
+    "890c460214c3",
+    "7b4436caec7b",
+    "06411e8df95b",
+    "c9a9b9a9cdc7",
+    "09b0624b398e",
+    "87f091484eba",
+    "d1465ef052bd",
+    "278965e3d613",
+    "c65cc0008064",
+    "ca3f773ce60b",
+    "7748d40eae43",
+    "afa7c75acd39",
+    "d189502da960",
+    "b69fe83bf15d",
+    "799e3a6bed21",
+    "76da6f57c400",
+    "d9cbc4c91b27",
+    "53e0248394f9",
+    "ab66e245bd10",
+    "092fbeaee59a",
+    "5e58efac50d7",
+    "42842024d438",
+    "74cf3a086962",
+    "80c9e920cdfd",
+    "a7b5471bbf5a",
+    "ac748f476e20",
+    "26fdcbacf3fc",
+    "2504814f71ae",
+    "8db664ac7980",
+    "6fc1a1386aad",
+    "67f5103ccf90",
+    "3c21d666214a",
+    "de8953970225",
+    "c496c5b7c940",
+    "90f5b47f1a23",
+    "52716a75ad9e",
+    "c3efd3fd7032",
+    "3bb2bd9fabc4",
+    "db5ef0800d7c"
    ]
   },
   "https://rss.arxiv.org/rss/cs.CR": {
-   "newest": "2026-12-10T05:00:00Z",
+   "newest": "2026-12-11T05:00:00Z",
    "seen": [
-    "38f18396c9af",
-    "d65da189abcb",
-    "ff36f592c6e0",
-    "9ac64c55ffea",
-    "72f570084c88",
-    "09b99c970602",
-    "f227cfe3480f",
-    "f2a7597ababf",
-    "1da4918bdf8d",
-    "8d2a74bba219",
-    "25dff2a13f52",
-    "cc0cbced2a64",
-    "c5bc7b1cfbeb",
-    "ba5e623c3a74",
-    "c7511afef453",
-    "3983ab307d22",
-    "c7e799278036",
-    "fcb08700b3ec",
-    "ce77f97b15d4",
-    "f65d928f2248",
-    "9fdbb86649ef",
-    "248f8a7d4323",
-    "54b60f7ed91f",
-    "c614e0dd3c08",
-    "a043c088796f",
-    "3b821ed19cca",
-    "65db857544b2",
-    "de25440ea6cf",
-    "7277abd8835e",
-    "eedcb5c23db2",
-    "b9e4b29e9e31",
-    "9415f2f381f1",
-    "521a7d2ad88d",
-    "8a71ac8d756b",
-    "d2ddd59cf093",
-    "a331dee2dab3",
-    "2508293330c8",
-    "521a2daa7a26",
-    "bb8ec4dc8b8f",
-    "a598e82d8459",
     "4556b2e89d26",
     "11d9da313e22",
     "fb6e31846711",
@@ -2029,19 +2012,52 @@
     "35b5061bf568",
     "aeb4391e649c",
     "d20e79e8b135",
-    "147230f1483a"
+    "147230f1483a",
+    "ca8f88e188ca",
+    "3dc1ddb9b84c",
+    "c29ddbc80af2",
+    "83bd3f287b74",
+    "0ec1bf577cde",
+    "1b8a6d14285c",
+    "01e73bed9ff7",
+    "9e33456a948d",
+    "67631611e9a6",
+    "341bede5b7c6",
+    "1bb7f039ba8f",
+    "5d27089562c0",
+    "dd3f5e93423c",
+    "aaea65df3187",
+    "ddc7d5249ad3",
+    "866331fa586c",
+    "a5d0fc00bd06",
+    "859730853aa5",
+    "632bd5fdea8d",
+    "92b77ef3ac60",
+    "97c4fb22f2ea",
+    "ddb0c47475d3",
+    "ff2e64cdb177",
+    "fead5d6297ca",
+    "7fc087c58df6",
+    "4ebaed15ce0e",
+    "22170d0d75da",
+    "3cf9548fcf86",
+    "13ec93947a4a",
+    "76bad4e06308",
+    "703d6ddc1107",
+    "1474497f83ec",
+    "6d002e72e5bf",
+    "ad42523dc447",
+    "4e771ed1c6c1",
+    "380ca93e8486",
+    "3547234eb252",
+    "1d808bb4d0a2",
+    "7d95cde3c6a6",
+    "97fafe49ec34"
    ]
   },
   "https://rss.arxiv.org/rss/cs.SE": {
-   "newest": "2026-12-10T05:00:00Z",
+   "newest": "2026-12-11T05:00:00Z",
    "seen": [
-    "a0e2e2820501",
-    "831963c9e26f",
-    "d333ab33266d",
-    "fdf1d3baf656",
-    "afeae8a35367",
-    "586380b1c590",
-    "fc2a6e6d87de",
     "88f83053579a",
     "b25e84f52cee",
     "ed102ed5de26",
@@ -2234,24 +2250,19 @@
     "b27c76af42b4",
     "67c59879b2d5",
     "38274fc7be0d",
-    "3ffce47a39dc"
+    "3ffce47a39dc",
+    "9ea040bc30e9",
+    "bd856ae40d4d",
+    "5c3a8b89d170",
+    "f60487c700bd",
+    "481561a7c320",
+    "c532977149fb",
+    "d2e68867737a"
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-10T08:40:20Z",
+   "newest": "2026-12-11T07:04:46Z",
    "seen": [
-    "1dc4676c8263",
-    "148f7e8fc320",
-    "3241c5d0e909",
-    "6b32b3a76586",
-    "a2076d4177b9",
-    "6b76a35deee9",
-    "1dff6dd6c93a",
-    "ddec81ba80b1",
-    "126567e065a7",
-    "0ad69605a849",
-    "4ccf67b96d4a",
-    "4f4cc6f19074",
     "57cf485fa921",
     "8e8debc4b233",
     "4d21e756021a",
@@ -2439,7 +2450,19 @@
     "022dcbb71982",
     "e25416299ef7",
     "081b0cf5ae6e",
-    "f42e019d3dca"
+    "f42e019d3dca",
+    "c7bf1a67ef6e",
+    "6decf2022111",
+    "6f35db08a1d7",
+    "fc8150cb31ac",
+    "2ed658a90509",
+    "34dab9bee9c4",
+    "a5106e5cf597",
+    "df5ee73f28a9",
+    "5e68968e1c4f",
+    "1b4ba6ffeb55",
+    "2a67482d8c89",
+    "f905860283a3"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2480,14 +2503,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-09T23:19:04Z",
+   "newest": "2026-12-10T21:59:56Z",
    "seen": [
-    "a9e8a33bef2a",
-    "b28c80c0602b",
-    "1a1ef0fce5d6",
-    "72690b9f256b",
-    "890fedd64368",
-    "e9b40ec59ff6",
     "bc97df8e6afe",
     "db7bfaa01f96",
     "957a2831b2a2",
@@ -2681,7 +2698,13 @@
     "faa0f35238d4",
     "f133640eb4d9",
     "40bf98e816f7",
-    "d89239839c88"
+    "d89239839c88",
+    "255c74306d39",
+    "8bc14b6bd92d",
+    "084257dff1c9",
+    "7c6d32a0bc72",
+    "89fef8110155",
+    "a85cce22fcc2"
    ]
   }
  }
